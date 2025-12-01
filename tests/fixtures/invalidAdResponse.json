@@ -1,0 +1,26 @@
+{
+  "data": {
+    "ad_library_main": {
+      "search_results_connection": {
+        "edges": [
+          {
+            "node": {
+              "ad_archive_id": "missing_required_fields",
+              "page_name": "Test Page"
+            }
+          },
+          {
+            "node": {
+              "page_id": "12345",
+              "is_active": "not_a_boolean"
+            }
+          },
+          {
+            "node": {}
+          }
+        ]
+      }
+    }
+  }
+}
+

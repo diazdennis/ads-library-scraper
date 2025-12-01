@@ -1,0 +1,23 @@
+{
+  "data": {
+    "ad_library_main": {
+      "search_results_connection": {
+        "edges": [
+          {
+            "node": {
+              "ad_archive_id": "1111111111111111",
+              "page_id": "999999999999",
+              "page_name": "Minimal Page",
+              "is_active": true,
+              "ad_creation_time": 1700000000,
+              "ad_delivery_start_time": 1700000000,
+              "ad_snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1111111111111111",
+              "publisher_platforms": ["facebook"]
+            }
+          }
+        ]
+      }
+    }
+  }
+}
+

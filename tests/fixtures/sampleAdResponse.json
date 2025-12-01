@@ -1,0 +1,69 @@
+{
+  "data": {
+    "ad_library_main": {
+      "search_results_connection": {
+        "edges": [
+          {
+            "node": {
+              "ad_archive_id": "1234567890123456",
+              "page_id": "282592881929497",
+              "page_name": "Test Page",
+              "is_active": true,
+              "ad_creation_time": 1700000000,
+              "ad_delivery_start_time": 1700000000,
+              "ad_delivery_stop_time": null,
+              "ad_creative_bodies": ["This is a test ad body"],
+              "ad_creative_link_titles": ["Test Ad Title"],
+              "ad_creative_link_captions": ["test.com"],
+              "ad_creative_link_descriptions": ["Test description"],
+              "ad_snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=1234567890123456",
+              "publisher_platforms": ["facebook", "instagram"],
+              "collation_count": 1,
+              "currency": "USD",
+              "demographic_distribution": [
+                {"percentage": "50", "age": "25-34", "gender": "male"},
+                {"percentage": "50", "age": "25-34", "gender": "female"}
+              ],
+              "region_distribution": [
+                {"percentage": "100", "region": "United States"}
+              ],
+              "impressions": {
+                "lower_bound": "1000",
+                "upper_bound": "5000"
+              },
+              "spend": {
+                "lower_bound": "100",
+                "upper_bound": "499",
+                "currency": "USD"
+              }
+            }
+          },
+          {
+            "node": {
+              "ad_archive_id": "9876543210987654",
+              "page_id": "282592881929497",
+              "page_name": "Test Page",
+              "is_active": false,
+              "ad_creation_time": 1699000000,
+              "ad_delivery_start_time": 1699000000,
+              "ad_delivery_stop_time": 1699500000,
+              "ad_creative_bodies": ["Another test ad", "Version 2 of the ad"],
+              "ad_creative_link_titles": ["Buy Now!"],
+              "ad_creative_link_captions": ["shop.test.com"],
+              "ad_creative_link_descriptions": [],
+              "ad_snapshot_url": "https://www.facebook.com/ads/archive/render_ad/?id=9876543210987654",
+              "publisher_platforms": ["facebook"],
+              "collation_count": 2,
+              "currency": "EUR"
+            }
+          }
+        ],
+        "page_info": {
+          "has_next_page": true,
+          "end_cursor": "abc123cursor"
+        }
+      }
+    }
+  }
+}
+
